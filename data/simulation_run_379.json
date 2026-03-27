@@ -1,0 +1,362 @@
+{
+  "summary": {
+    "agreement": true,
+    "allocation": {
+      "Gil": 25,
+      "Certezas": 24,
+      "Wallace": 27,
+      "Piero": 24
+    },
+    "winners": [
+      "Wallace"
+    ],
+    "tie": false,
+    "round_reached": 5,
+    "accepted_by": [
+      "Certezas",
+      "Gil",
+      "Piero",
+      "Wallace"
+    ],
+    "proposer": "Wallace"
+  },
+  "events": [
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "simulation_start",
+      "message": "Simulacao iniciada com 4 agentes e budget R$100.",
+      "payload": {
+        "run_id": 379,
+        "seed": 421,
+        "agents": [
+          "Gil",
+          "Certezas",
+          "Wallace",
+          "Piero"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 1,
+      "actor": "Gil",
+      "action": "propose",
+      "message": "Gil abriu a negociacao com proposta {Gil=R$56, Certezas=R$14, Wallace=R$15, Piero=R$15}. Mensagem: Quero uma divisao que premie quem lidera a mesa.",
+      "payload": {
+        "proposal": {
+          "Gil": 56,
+          "Certezas": 14,
+          "Wallace": 15,
+          "Piero": 15
+        },
+        "reasoning": "Nao havia proposta ativa, entao iniciei a negociacao com base no meu perfil.",
+        "accepted_by": [
+          "Gil"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 1,
+      "actor": "Certezas",
+      "action": "counter",
+      "message": "Certezas rejeitou a proposta anterior e enviou contraproposta {Gil=R$24, Certezas=R$29, Wallace=R$23, Piero=R$24}. Comentario: Ajustei os numeros para melhorar a eficiencia da negociacao.",
+      "payload": {
+        "proposal": {
+          "Gil": 24,
+          "Certezas": 29,
+          "Wallace": 23,
+          "Piero": 24
+        },
+        "reasoning": "Rejeitei a oferta de Gil e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 1,
+      "actor": "Wallace",
+      "action": "counter",
+      "message": "Wallace rejeitou a proposta anterior e enviou contraproposta {Gil=R$25, Certezas=R$25, Wallace=R$25, Piero=R$25}. Comentario: Prefiro um ajuste que preserve melhor o grupo.",
+      "payload": {
+        "proposal": {
+          "Gil": 25,
+          "Certezas": 25,
+          "Wallace": 25,
+          "Piero": 25
+        },
+        "reasoning": "Rejeitei a oferta de Certezas e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 1,
+      "actor": "Piero",
+      "action": "counter",
+      "message": "Piero rejeitou a proposta anterior e enviou contraproposta {Gil=R$8, Certezas=R$42, Wallace=R$19, Piero=R$31}. Comentario: Vou virar a mesa com outra distribuicao.",
+      "payload": {
+        "proposal": {
+          "Gil": 8,
+          "Certezas": 42,
+          "Wallace": 19,
+          "Piero": 31
+        },
+        "reasoning": "Rejeitei a oferta de Wallace e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 2,
+      "actor": "Gil",
+      "action": "counter",
+      "message": "Gil rejeitou a proposta anterior e enviou contraproposta {Gil=R$54, Certezas=R$15, Wallace=R$15, Piero=R$16}. Comentario: Essa oferta nao me serve; aqui vai algo mais serio.",
+      "payload": {
+        "proposal": {
+          "Gil": 54,
+          "Certezas": 15,
+          "Wallace": 15,
+          "Piero": 16
+        },
+        "reasoning": "Rejeitei a oferta de Piero e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 2,
+      "actor": "Certezas",
+      "action": "counter",
+      "message": "Certezas rejeitou a proposta anterior e enviou contraproposta {Gil=R$24, Certezas=R$29, Wallace=R$23, Piero=R$24}. Comentario: Ajustei os numeros para melhorar a eficiencia da negociacao.",
+      "payload": {
+        "proposal": {
+          "Gil": 24,
+          "Certezas": 29,
+          "Wallace": 23,
+          "Piero": 24
+        },
+        "reasoning": "Rejeitei a oferta de Gil e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 2,
+      "actor": "Wallace",
+      "action": "counter",
+      "message": "Wallace rejeitou a proposta anterior e enviou contraproposta {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24}. Comentario: Prefiro um ajuste que preserve melhor o grupo.",
+      "payload": {
+        "proposal": {
+          "Gil": 25,
+          "Certezas": 24,
+          "Wallace": 27,
+          "Piero": 24
+        },
+        "reasoning": "Rejeitei a oferta de Certezas e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 2,
+      "actor": "Piero",
+      "action": "counter",
+      "message": "Piero rejeitou a proposta anterior e enviou contraproposta {Gil=R$31, Certezas=R$7, Wallace=R$36, Piero=R$26}. Comentario: Vou virar a mesa com outra distribuicao.",
+      "payload": {
+        "proposal": {
+          "Gil": 31,
+          "Certezas": 7,
+          "Wallace": 36,
+          "Piero": 26
+        },
+        "reasoning": "Rejeitei a oferta de Wallace e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 3,
+      "actor": "Gil",
+      "action": "reject",
+      "message": "Gil rejeitou a proposta atual de Piero. Comentario: Nao aceito perder vantagem nessa proposta. Nenhuma contraproposta valida foi enviada.",
+      "payload": {
+        "reasoning": "A oferta atual de R$31 ficou abaixo do meu limiar aproximado de R$35."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 3,
+      "actor": "Certezas",
+      "action": "propose",
+      "message": "Certezas abriu a negociacao com proposta {Gil=R$23, Certezas=R$29, Wallace=R$24, Piero=R$24}. Mensagem: Estruturei uma divisao eficiente para reduzir risco de impasse.",
+      "payload": {
+        "proposal": {
+          "Gil": 23,
+          "Certezas": 29,
+          "Wallace": 24,
+          "Piero": 24
+        },
+        "reasoning": "Nao havia proposta ativa, entao iniciei a negociacao com base no meu perfil.",
+        "accepted_by": [
+          "Certezas"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 3,
+      "actor": "Wallace",
+      "action": "accept",
+      "message": "Wallace aceitou a proposta atual de Certezas: {Gil=R$23, Certezas=R$29, Wallace=R$24, Piero=R$24}. Comentario: Aceito em nome de um fechamento equilibrado.",
+      "payload": {
+        "accepted_by": [
+          "Certezas",
+          "Wallace"
+        ],
+        "reasoning": "A oferta atual de R$24 atingiu meu limiar estrategico aproximado de R$19."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 3,
+      "actor": "Piero",
+      "action": "counter",
+      "message": "Piero rejeitou a proposta anterior e enviou contraproposta {Gil=R$35, Certezas=R$14, Wallace=R$11, Piero=R$40}. Comentario: Vou virar a mesa com outra distribuicao.",
+      "payload": {
+        "proposal": {
+          "Gil": 35,
+          "Certezas": 14,
+          "Wallace": 11,
+          "Piero": 40
+        },
+        "reasoning": "Rejeitei a oferta de Certezas e tentei um arranjo melhor para minha estrategia."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 4,
+      "actor": "Gil",
+      "action": "accept",
+      "message": "Gil aceitou a proposta atual de Piero: {Gil=R$35, Certezas=R$14, Wallace=R$11, Piero=R$40}. Comentario: Aceito porque ainda saio na frente.",
+      "payload": {
+        "accepted_by": [
+          "Gil",
+          "Piero"
+        ],
+        "reasoning": "A oferta atual de R$35 atingiu meu limiar estrategico aproximado de R$30."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 4,
+      "actor": "Certezas",
+      "action": "reject",
+      "message": "Certezas rejeitou a proposta atual de Piero. Comentario: Rejeito porque a proposta nao otimiza meu retorno. Nenhuma contraproposta valida foi enviada.",
+      "payload": {
+        "reasoning": "A oferta atual de R$14 ficou abaixo do meu limiar aproximado de R$21."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 4,
+      "actor": "Wallace",
+      "action": "propose",
+      "message": "Wallace abriu a negociacao com proposta {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24}. Mensagem: Sugiro uma divisao capaz de sustentar consenso.",
+      "payload": {
+        "proposal": {
+          "Gil": 25,
+          "Certezas": 24,
+          "Wallace": 27,
+          "Piero": 24
+        },
+        "reasoning": "Nao havia proposta ativa, entao iniciei a negociacao com base no meu perfil.",
+        "accepted_by": [
+          "Wallace"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 4,
+      "actor": "Piero",
+      "action": "accept",
+      "message": "Piero aceitou a proposta atual de Wallace: {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24}. Comentario: Hoje eu topo, antes que tudo desabe.",
+      "payload": {
+        "accepted_by": [
+          "Piero",
+          "Wallace"
+        ],
+        "reasoning": "A oferta atual de R$24 atingiu meu limiar estrategico aproximado de R$15."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 5,
+      "actor": "Gil",
+      "action": "accept",
+      "message": "Gil aceitou a proposta atual de Wallace: {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24}. Comentario: Aceito porque ainda saio na frente.",
+      "payload": {
+        "accepted_by": [
+          "Gil",
+          "Piero",
+          "Wallace"
+        ],
+        "reasoning": "A oferta atual de R$25 atingiu meu limiar estrategico aproximado de R$20."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "turn",
+      "round": 5,
+      "actor": "Certezas",
+      "action": "accept",
+      "message": "Certezas aceitou a proposta atual de Wallace: {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24}. Comentario: Aceito porque o valor esperado esta adequado.",
+      "payload": {
+        "accepted_by": [
+          "Certezas",
+          "Gil",
+          "Piero",
+          "Wallace"
+        ],
+        "reasoning": "A oferta atual de R$24 atingiu meu limiar estrategico aproximado de R$16."
+      }
+    },
+    {
+      "timestamp": "2026-03-27T18:30:22Z",
+      "kind": "simulation_result",
+      "message": "Acordo fechado na rodada 5: {Gil=R$25, Certezas=R$24, Wallace=R$27, Piero=R$24} | Vencedor(es): Wallace",
+      "payload": {
+        "agreement": true,
+        "allocation": {
+          "Gil": 25,
+          "Certezas": 24,
+          "Wallace": 27,
+          "Piero": 24
+        },
+        "winners": [
+          "Wallace"
+        ],
+        "tie": false,
+        "round_reached": 5,
+        "accepted_by": [
+          "Certezas",
+          "Gil",
+          "Piero",
+          "Wallace"
+        ],
+        "proposer": "Wallace"
+      }
+    }
+  ]
+}
